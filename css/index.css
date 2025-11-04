@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: #f5f5dc;
+}
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 60px;
+  background: linear-gradient(to bottom, #7a5b3e, gold, #7a5b3e);
+  box-shadow: 0 0 10px rgba(123, 88, 59, 0.4);
+  border-radius: 2px;
+  z-index: -1;
+}
+
+body::before { left: 0; }
+body::after  { right: 0; }
+
+.logo {
+  margin: 50px;
+  margin-left: 60px;
+
+}
+
+.titulo {
+  text-align: center;
+  font-family: 'Dancing Script';
+  font-size: clamp(2rem, 6vw, 80px);
+  margin-bottom: 40px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 9rem;
+  margin: 80px 5vw;
+  flex-wrap: wrap;
+}
+
+
+.box {
+  flex: 1 1 300px;     
+  max-width: 500px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: #FFE4B5;
+
+  opacity: 0;
+  transition: all 0.6s ease-out;
+}
+
+
+.box.left {
+  transform: translateX(-100%);
+  text-align: center;
+}
+
+.box.right {
+  transform: translateX(100%);
+  text-align: right;
+}
+
+.box.show {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+
+.caixa-titulo {
+  font-weight: bold;
+  font-size: 2.9rem;
+  text-align: center;
+  margin-bottom: 10px;
+  font-family: 'Dancing Script';
+  color: red
+}
+
+.caixa-texto-esquerda {
+  text-align: left;
+  font-size: 1.5rem;
+}
+
+.caixa-texto-meio {
+  text-align: center;
+  font-size: 1rem;
+}
